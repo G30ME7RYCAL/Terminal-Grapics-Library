@@ -12,7 +12,7 @@ To draw your point, call
 tglDrawPoint(redPoint, SCR);
 ```
 SCR is the TGLwindow object we created [Chapter 01](docs/01_window-and-display.md).
-
+<br><br>
 ## A line
 You can create a line segment by creating a `TGLseg` object, and giving a start point and an end point.
 For example:
@@ -28,3 +28,8 @@ Finally, to draw it to the window, use `tglDrawSeg()` and pass the `TGLseg` obje
 ```cpp
 tglDrawSeg(greenLine, SCR);
 ```
+<br><br>
+## Polygons
+
+### PolyFrame, the outline of a polygon.
+A polyFrame is defined by a vector its vertices.
