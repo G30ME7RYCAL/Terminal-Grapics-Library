@@ -52,10 +52,6 @@ int main() {
 
     TGLwindow SCR {100, 100, TGL_GRAY}; // Window surface with a gray background
 
-    if (!tglCreateWindow(SCR)) {
-        std::cerr << "ERROR Creating Window Array: " << pullErr() << std::endl;
-    }
-
     // Triangle
     TGLpolygon tri;
     tri.vertices = { {10, 80}, {50, 20}, {90, 80} };
